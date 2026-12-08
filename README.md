@@ -12,6 +12,8 @@ I'm Vedant, a software developer interested in building useful products and unde
 
 I enjoy working across the stack, from application interfaces and backend services to machine learning workflows and systems-level concepts. I value clean engineering, learning by building, and turning ideas into working software.
 
+I also solve CTFs for fun. Here is the proof: I walked into a bar, ordered `' OR 1=1;--`, and somehow ended up owning the bar's entire customer database.
+
 ```text
 FOCUS        full-stack development, AI/ML, backend engineering, systems
 INTERESTS    developer tools, intelligent applications, software architecture
@@ -73,6 +75,14 @@ OPEN TO      engineering collaborations and open-source contributions
 </picture>
 
 </div>
+
+## `hobbies`
+
+<img src="./assets/prompt-hobbies.svg" alt="root@vedant:~$ cat hobbies.txt" width="100%" />
+
+```text
+touching grass
+```
 
 ---
 
