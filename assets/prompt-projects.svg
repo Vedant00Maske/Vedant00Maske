@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="44" viewBox="0 0 880 44" role="img" aria-label="root@vedant:~$ ls -l ./projects">
+<defs><clipPath id="c"><rect x="153.0" y="0" width="0" height="44"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0" keyTimes="0.0000;0.0405;0.1058;0.1946;0.2669;0.3268;0.3969;0.4373;0.4916;0.5396;0.5839;0.6651;0.7194;0.7998;0.8719;0.9206;0.9991" calcMode="discrete" dur="1.114s" begin="0.7s" fill="freeze"/></rect></clipPath></defs>
+<rect x="0.5" y="0.5" width="879" height="43" rx="8" fill="#000000" stroke="#1c4d12"/>
+<g font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,Monaco,'Courier New',monospace" font-size="15" style="white-space:pre">
+<text x="18.0 27.0 36.0 45.0 54.0 63.0 72.0 81.0 90.0 99.0 108.0" y="28" fill="#39FF14" font-weight="700">root@vedant</text><text x="117.0 126.0 135.0 144.0" y="28" fill="#FFFFFF">:~$ </text>
+<g clip-path="url(#c)"><text x="153.0 162.0 171.0 180.0 189.0 198.0 207.0 216.0 225.0 234.0 243.0 252.0 261.0 270.0 279.0 288.0" y="28" fill="#FFFFFF">ls -l ./projects</text></g>
+</g>
+<rect x="153.0" y="14" width="9.0" height="18" fill="#39FF14">
+<animate attributeName="x" values="153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0;243.0;252.0;261.0;270.0;279.0;288.0;297.0" keyTimes="0.0000;0.0405;0.1058;0.1946;0.2669;0.3268;0.3969;0.4373;0.4916;0.5396;0.5839;0.6651;0.7194;0.7998;0.8719;0.9206;0.9991" calcMode="discrete" dur="1.114s" begin="0.7s" fill="freeze"/>
+<animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite" end="0.7s"/>
+<set attributeName="visibility" to="hidden" begin="2.413s" fill="freeze"/>
+</rect>
+</svg>
